@@ -117,11 +117,11 @@ class Beam {
     const dy = this.y - mouse.y;
     const dist = Math.sqrt(dx * dx + dy * dy);
 
-    if (dist < 100) {
+    if (dist < 200) {
         const angle = Math.atan2(dy, dx);
-        const force = (100 - dist) / 100;
-        this.vx += Math.cos(angle) * force;
-        this.vy += Math.sin(angle) * force;
+        const force = (200 - dist) / 200;
+        this.vx += Math.cos(angle) * force * 2;
+        this.vy += Math.sin(angle) * force * 2;
     }
 
     // Dampen velocity

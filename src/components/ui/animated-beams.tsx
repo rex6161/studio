@@ -26,6 +26,7 @@ export const AnimatedBeams = ({
 
     let w = 0, h = 0;
     const beams: Beam[] = [];
+    const mouse = { x: -9999, y: -9999 };
 
     const resize = () => {
       w = container.offsetWidth;
@@ -35,6 +36,18 @@ export const AnimatedBeams = ({
     };
     resize();
     window.addEventListener("resize", resize);
+    
+    container.addEventListener("mousemove", (e) => {
+      const rect = container.getBoundingClientRect();
+      mouse.x = e.clientX - rect.left;
+      mouse.y = e.clientY - rect.top;
+    });
+
+    container.addEventListener("mouseleave", () => {
+        mouse.x = -9999;
+        mouse.y = -9999;
+    });
+
 
     for (let i = 0; i < 50; i++) {
       beams.push(new Beam(w, h));
@@ -45,7 +58,7 @@ export const AnimatedBeams = ({
       ctx.globalCompositeOperation = "lighter";
 
       for (const beam of beams) {
-        beam.update(w, h);
+        beam.update(w, h, mouse);
         beam.draw(ctx);
       }
       requestAnimationFrame(loop);
@@ -65,6 +78,11 @@ export const AnimatedBeams = ({
     </div>
   );
 };
+
+interface MousePosition {
+    x: number;
+    y: number;
+}
 
 class Beam {
   x: number;
@@ -90,10 +108,26 @@ class Beam {
     this.color = `hsla(${hue}, 91%, 60%, 0)`;
   }
   
-  update(w: number, h: number) {
+  update(w: number, h: number, mouse: MousePosition) {
     this.x += this.vx;
     this.y += this.vy;
     this.life--;
+
+    const dx = this.x - mouse.x;
+    const dy = this.y - mouse.y;
+    const dist = Math.sqrt(dx * dx + dy * dy);
+
+    if (dist < 100) {
+        const angle = Math.atan2(dy, dx);
+        const force = (100 - dist) / 100 * 0.5;
+        this.vx += Math.cos(angle) * force;
+        this.vy += Math.sin(angle) * force;
+    }
+
+    // Dampen velocity
+    this.vx *= 0.98;
+    this.vy *= 0.98;
+
 
     if (this.x < 0 || this.x > w || this.y < 0 || this.y > h || this.life <= 0) {
       this.reset(w, h);

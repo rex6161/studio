@@ -65,3 +65,8 @@ body {
 .gradient-text {
     @apply bg-clip-text text-transparent;
 }
+
+.dot-bg {
+    background-image: radial-gradient(circle, hsl(var(--primary) / 0.1), transparent 1px);
+    background-size: 20px 20px;
+}

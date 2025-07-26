@@ -2,17 +2,13 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Github } from 'lucide-react';
 import { ArrowRight } from 'lucide-react';
-import { DotBackground } from '@/components/ui/dot-background';
+import { VortexBackground } from '@/components/ui/vortex-background';
 
 export function Hero() {
   return (
     <section className="relative">
-      <DotBackground>
+      <VortexBackground>
         <div className="relative z-10 py-20 sm:py-28 md:py-32 lg:py-40">
-            <div
-            aria-hidden="true"
-            className="absolute inset-0 -z-10 bg-[radial-gradient(circle_400px_at_50%_400px,#4f46e520,transparent)]"
-          ></div>
           <div className="container text-center">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
               Build Mobile.{' '}
@@ -43,7 +39,7 @@ export function Hero() {
             </div>
           </div>
         </div>
-      </DotBackground>
+      </VortexBackground>
     </section>
   );
 }

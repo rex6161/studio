@@ -65,12 +65,3 @@ body {
 .gradient-text {
     @apply bg-clip-text text-transparent;
 }
-
-@keyframes vortex {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}

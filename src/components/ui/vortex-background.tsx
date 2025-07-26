@@ -64,7 +64,7 @@ export const VortexBackground = ({
     loop();
     
     return () => window.removeEventListener("resize", resize);
-  }, []);
+  }, [baseHue, particleCount, rangeY]);
 
   return (
     <div className={cn("relative h-full w-full", containerClassName)}>

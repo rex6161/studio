@@ -67,7 +67,7 @@ export const VortexBackground = ({
   }, [baseHue, particleCount, rangeY]);
 
   return (
-    <div className={cn("relative h-full w-full", containerClassName)}>
+    <div className={cn("relative h-full w-full", containerClassName)} ref={containerRef}>
       <canvas
         ref={canvasRef}
         className="absolute inset-0 h-full w-full"

@@ -2,12 +2,12 @@ import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Github } from 'lucide-react';
 import { ArrowRight } from 'lucide-react';
-import { VortexBackground } from '@/components/ui/vortex-background';
+import { AnimatedBeams } from '@/components/ui/animated-beams';
 
 export function Hero() {
   return (
     <section className="relative">
-      <VortexBackground>
+      <AnimatedBeams>
         <div className="relative z-10 py-20 sm:py-28 md:py-32 lg:py-40">
           <div className="container text-center">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
@@ -39,7 +39,7 @@ export function Hero() {
             </div>
           </div>
         </div>
-      </VortexBackground>
+      </AnimatedBeams>
     </section>
   );
 }

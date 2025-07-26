@@ -49,7 +49,7 @@ export const AnimatedBeams = ({
     });
 
 
-    for (let i = 0; i < 50; i++) {
+    for (let i = 0; i < 100; i++) {
       beams.push(new Beam(w, h));
     }
 
@@ -119,7 +119,7 @@ class Beam {
 
     if (dist < 100) {
         const angle = Math.atan2(dy, dx);
-        const force = (100 - dist) / 100 * 0.5;
+        const force = (100 - dist) / 100;
         this.vx += Math.cos(angle) * force;
         this.vy += Math.sin(angle) * force;
     }

@@ -10,7 +10,7 @@ export function Cta() {
             Ready to build beautiful mobile apps?
           </h2>
           <p className="mt-4 text-lg text-primary-foreground/80 max-w-2xl mx-auto">
-            Dive into the documentation, explore the components, and see how AuraNative can transform your development workflow.
+            Dive into the documentation, explore the components, and see how MomentumUI can transform your React Native development workflow.
           </p>
           <Button asChild size="lg" variant="secondary" className="mt-10">
             <Link href="/docs/getting-started">

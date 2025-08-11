@@ -37,7 +37,7 @@ const prompt = ai.definePrompt({
   name: 'componentVariantPrompt',
   input: {schema: ComponentVariantInputSchema},
   output: {schema: ComponentVariantOutputSchema},
-  prompt: `You are an AI-powered tool that suggests component variants based on design heuristics for AuraNative components using Tailwind CSS.
+  prompt: `You are an AI-powered tool that suggests component variants based on design heuristics for MomentumUI components using Tailwind CSS.
 
 You will receive the component name, the base style, and the number of variants to generate.
 

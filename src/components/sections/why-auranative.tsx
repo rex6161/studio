@@ -15,7 +15,7 @@ const features = [
     {
         icon: <Sparkles className="h-8 w-8 text-accent" />,
         title: "Built From Scratch",
-        description: "Not a clone or fork. AuraNative introduces a new UI philosophy for mobile, built from the ground up."
+        description: "Not a clone or fork. MomentumUI introduces a new UI philosophy for mobile, built from the ground up."
     },
     {
         icon: <Zap className="h-8 w-8 text-accent" />,
@@ -34,16 +34,16 @@ const features = [
     }
 ]
 
-export function WhyAuraNative() {
+export function WhyMomentumUI() {
     return (
         <section className="py-20 sm:py-28">
             <div className="container">
                 <div className="text-center">
                     <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                        Why Choose AuraNative?
+                        Why Choose MomentumUI?
                     </h2>
                     <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-                        AuraNative isn't just another component library. It's a statement.
+                        MomentumUI isn't just another component library. It's a statement.
                     </p>
                 </div>
                 <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">

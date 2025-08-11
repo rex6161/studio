@@ -6,8 +6,8 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'AuraNative - Beautiful, Animated, Mobile-First UI Components',
-  description: 'AuraNative is a mobile-only UI component library for React Native, Expo, and Tailwind CSS (NativeWind). Build beautiful, animated, and fully customizable mobile apps with ease.',
+  title: 'MomentumUI - Beautiful, Animated, Mobile-First UI Components for React Native',
+  description: 'MomentumUI is a mobile-only UI component library for React Native, Expo, and Tailwind CSS (NativeWind). Build beautiful, animated, and fully customizable mobile apps with ease.',
 };
 
 export default function RootLayout({

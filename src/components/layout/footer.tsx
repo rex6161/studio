@@ -12,7 +12,7 @@ export function Footer() {
           </p>
         </div>
         <p className="text-center text-sm text-muted-foreground md:text-left">
-          © {new Date().getFullYear()} AuraNative. All rights reserved.
+          © {new Date().getFullYear()} MomentumUI. All rights reserved.
         </p>
       </div>
     </footer>

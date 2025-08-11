@@ -17,7 +17,7 @@ export function Hero() {
               </span>
             </h1>
             <p className="mt-6 max-w-2xl mx-auto text-lg tracking-tight text-muted-foreground md:text-xl">
-              AuraNative is a mobile-only UI library for React Native, giving you
+              MomentumUI is a mobile-only UI library for React Native, giving you
               beautiful, animated, and fully themeable components out-of-the-box.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">

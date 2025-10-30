@@ -10,7 +10,6 @@ import { useIsMobile } from '@/hooks/use-mobile';
 
 const navLinks = [
   { href: '/docs/getting-started', label: 'Docs' },
-  { href: '/generator', label: 'Generator' },
 ];
 
 export function Header() {

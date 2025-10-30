@@ -7,7 +7,7 @@ import { Footer } from '@/components/layout/footer';
 
 export const metadata: Metadata = {
   title: 'Motionwind - Beautiful, Animated, Mobile-First UI Components for React Native',
-  description: 'Motionwind is a mobile-only UI component library for React Native, Expo, and Tailwind CSS (NativeWind). Build beautiful, animated, and fully customizable mobile apps with ease.',
+  description: 'Motionwind is a mobile-only UI component library for React Native and Expo. It uses NativeWind to bring the power of Tailwind CSS to your mobile apps.',
 };
 
 export default function RootLayout({

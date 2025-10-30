@@ -43,7 +43,7 @@ export default function GettingStartedPage() {
         <section>
           <h2 className="font-headline text-2xl font-semibold tracking-tight">Installation</h2>
           <p className="mt-2">
-            First, you need to have a React Native project with NativeWind (Tailwind CSS) set up. If you don't, please follow the <a href="https://www.nativewind.dev/v2/getting-started/installation" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">NativeWind installation guide</a> first.
+            First, you need to have a React Native project with NativeWind set up. If you don't, please follow the <a href="https://www.nativewind.dev/v4/getting-started/installation" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">NativeWind installation guide</a> first. NativeWind is required as it brings Tailwind CSS to React Native.
           </p>
           <p className="mt-2">
             Once your project is ready, install Motionwind from npm or yarn:
@@ -52,9 +52,9 @@ export default function GettingStartedPage() {
         </section>
         
         <section>
-          <h2 className="font-headline text-2xl font-semibold tracking-tight">Configure Tailwind CSS</h2>
+          <h2 className="font-headline text-2xl font-semibold tracking-tight">Configure NativeWind</h2>
           <p className="mt-2">
-            Next, you need to configure Tailwind CSS to scan Motionwind's component files for classes. Add the path to your <code className="font-code text-sm bg-muted p-1 rounded-sm">tailwind.config.js</code> file.
+            Next, you need to configure NativeWind by updating your <code className="font-code text-sm bg-muted p-1 rounded-sm">tailwind.config.js</code> file to scan Motionwind's component files for classes.
           </p>
           <CodeBlock code={tailwindConfigCode} lang="javascript" className="mt-4" />
         </section>

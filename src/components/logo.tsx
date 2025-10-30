@@ -11,16 +11,23 @@ export function Logo(props: SVGProps<SVGSVGElement>) {
       {...props}
     >
       <path
-        d="M16 3L3 29H29L16 3Z"
+        d="M4 16C4 16 8 12 16 16C24 20 28 16 28 16"
         stroke="hsl(var(--primary))"
-        strokeWidth="2"
+        strokeWidth="2.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
       <path
-        d="M10 20L16 8L22 20"
+        d="M4 24C4 24 8 20 16 24C24 28 28 24 28 24"
         stroke="hsl(var(--accent))"
-        strokeWidth="2"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M4 8C4 8 8 4 16 8C24 12 28 8 28 8"
+        stroke="hsl(var(--primary))"
+        strokeWidth="2.5"
         strokeLinecap="round"
         strokeLinejoin="round"
       />

@@ -60,7 +60,7 @@ export default function ThemingPage() {
           <p className="mt-2">
             For more advanced theming or dynamic theme switching, you can pass a theme object to the <code className="font-code text-sm bg-muted p-1 rounded-sm">MotionwindProvider</code>. This object will be deeply merged with the default theme.
           </p>
-          <CodeBlock code={providerThemeCode} lang="tsx" className="mt-4" />
+          <CodeBlock code={providerCode} lang="tsx" className="mt-4" />
         </section>
 
         <section>

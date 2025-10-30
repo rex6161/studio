@@ -3,9 +3,9 @@ import { CodeBlock } from "@/components/code-block";
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 
-const installCode = `npm install momentum-ui
+const installCode = `npm install motionwind
 # or
-yarn add momentum-ui`;
+yarn add motionwind`;
 
 export function GetStartedPreview() {
   return (
@@ -17,7 +17,7 @@ export function GetStartedPreview() {
               Get Started in Minutes
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Integrating MomentumUI into your project is simple. Follow our guide to get up and running, and start building beautiful mobile apps today.
+              Integrating Motionwind into your project is simple. Follow our guide to get up and running, and start building beautiful mobile apps today.
             </p>
             <Button asChild className="mt-8" size="lg">
               <Link href="/docs/getting-started">

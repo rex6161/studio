@@ -1,5 +1,5 @@
 import { Hero } from "@/components/sections/hero";
-import { WhyMomentumUI } from "@/components/sections/why-momentum-ui";
+import { WhyMotionwind } from "@/components/sections/why-motionwind";
 import { ComponentPreviews } from "@/components/sections/component-previews";
 import { GetStartedPreview } from "@/components/sections/get-started-preview";
 import { Cta } from "@/components/sections/cta";
@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       <Hero />
-      <WhyMomentumUI />
+      <WhyMotionwind />
       <ComponentPreviews />
       <GetStartedPreview />
       <div className="px-4">

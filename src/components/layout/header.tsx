@@ -23,7 +23,7 @@ export function Header() {
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Logo className="h-6 w-6" />
             <span className="font-bold font-headline sm:inline-block">
-              MomentumUI
+              Motionwind
             </span>
           </Link>
         </div>
@@ -41,7 +41,7 @@ export function Header() {
                 <div className="flex flex-col h-full py-6">
                     <Link href="/" className="mr-6 flex items-center space-x-2 mb-8">
                         <Logo className="h-6 w-6" />
-                        <span className="font-bold font-headline">MomentumUI</span>
+                        <span className="font-bold font-headline">Motionwind</span>
                     </Link>
                     <nav className="flex flex-col gap-4">
                         {navLinks.map((link) => (
